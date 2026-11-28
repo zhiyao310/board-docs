@@ -17,16 +17,16 @@ profile: DF9GMS
 
 ```
 
-sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
+sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
 
 ```
 
 安装ruyi包管理器（其他安装方式见[官方安装文档](https://ruyisdk.org/docs/Package-Manager/installation)）
 
 ```bash
-wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/tags/0.51.0/ruyi-0.51.0.riscv64
-chmod +x ./ruyi-0.51.0.riscv64
-sudo cp -v ./ruyi-0.51.0.riscv64 /usr/local/bin/ruyi
+wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/stable/latest/ruyi.riscv64
+chmod +x ./ruyi.riscv64
+sudo cp -v ./ruyi.riscv64 /usr/local/bin/ruyi
 ```
 
 安装工具链
@@ -63,7 +63,7 @@ ruyi install gnu-plct llvm-plct
 
 [![df9gms 引脚图](https://raw.githubusercontent.com/ZihanCheng63/my-repo/main/videos/df9gms.png)](https://raw.githubusercontent.com/ZihanCheng63/my-repo/main/videos/df9gms.png)
 
-  
+
 
 [![duos-pinout-v1.1](https://raw.githubusercontent.com/ruyisdk/board-docs/main/Duo_S/images/duos-pinout-v1.1.webp)](https://raw.githubusercontent.com/ruyisdk/board-docs/main/Duo_S/images/duos-pinout-v1.1.webp)
 

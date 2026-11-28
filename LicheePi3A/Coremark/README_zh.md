@@ -16,15 +16,15 @@ profile: Coremark
 安装依赖包
 
 ```
-sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
+sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
 ```
 
 安装ruyi包管理器（其他安装方式见[官方安装文档](https://ruyisdk.org/docs/Package-Manager/installation)）
 
 ```bash
-wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/tags/0.51.0/ruyi-0.51.0.riscv64
-chmod +x ./ruyi-0.51.0.riscv64
-sudo cp -v ./ruyi-0.51.0.riscv64 /usr/local/bin/ruyi
+wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/stable/latest/ruyi.riscv64
+chmod +x ./ruyi.riscv64
+sudo cp -v ./ruyi.riscv64 /usr/local/bin/ruyi
 ```
 
 安装GCC和LLVM工具链
@@ -100,7 +100,7 @@ CoreMark 1.0 : 6134.969325 / GCC15.1.0 20250912 (experimental) -O2 -march=rv64gc
 返回上级目录并退出 ruyi LLVM 虚拟环境
 
 ```
-cd ..; ruyi-deactivate
+cd ..; ruyi-deactivate
 ```
 
 ## Coremark（LLVM）
@@ -159,5 +159,5 @@ CoreMark 1.0 : 5097.548543 / RuyiSDK Clang 21.1.0 (https://github.com/ruyisdk/ll
 返回上级目录并退出 ruyi LLVM 虚拟环境
 
 ```
-cd ..; ruyi-deactivate
+cd ..; ruyi-deactivate
 ```

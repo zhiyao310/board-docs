@@ -20,9 +20,9 @@ profile: Coremark
 ```bash
 sudo apt update; sudo apt install -y wget tar zstd xz-utils git build-essential
 
-wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/tags/0.51.0/ruyi-0.51.0.riscv64
-chmod +x ./ruyi-0.51.0.riscv64
-sudo cp -v ./ruyi-0.51.0.riscv64 /usr/local/bin/ruyi
+wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/stable/latest/ruyi.riscv64
+chmod +x ./ruyi.riscv64
+sudo cp -v ./ruyi.riscv64 /usr/local/bin/ruyi
 ```
 
 安装GCC和LLVM工具链
@@ -85,7 +85,7 @@ CoreMark 1.0 : 2697.841727 / GCC15.1.0 20250912 (experimental) -O2 -march=rv64gc
 退出ruyi GCC虚拟环境
 
 ```
-cd ..; ruyi-deactivate
+cd ..; ruyi-deactivate
 ```
 
 ## Coremark (LLVM版)
@@ -138,6 +138,5 @@ CoreMark 1.0 : 3053.435115 / RuyiSDK Clang 21.1.0 (https://github.com/ruyisdk/ll
 退出ruyi GCC虚拟环境
 
 ```
-cd ..; ruyi-deactivate
+cd ..; ruyi-deactivate
 ```
-

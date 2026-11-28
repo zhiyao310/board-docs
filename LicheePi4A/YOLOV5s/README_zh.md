@@ -93,7 +93,7 @@ docker run -itd --name hhb_env hhb4tools/hhb:latest
 #进入容器
 docker exec -it hhb_env /bin/bash
 ```
-下载Yolov5s模型    
+下载Yolov5s模型  
 下载到示例目录 /home/example/th1520_npu/yolov5s 下：  
 ```bash
 mkdir -p /home/example/th1520_npu/yolov5s
@@ -192,9 +192,9 @@ exit
 安装ruyi包管理器（其他安装方式见[官方安装文档](https://ruyisdk.org/docs/Package-Manager/installation)）
 
 ```bash
-wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/tags/0.51.0/ruyi-0.51.0.amd64
-chmod +x ./ruyi-0.51.0.amd64
-sudo cp -v ./ruyi-0.51.0.amd64 /usr/local/bin/ruyi
+wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/stable/latest/ruyi.amd64
+chmod +x ./ruyi.amd64
+sudo cp -v ./ruyi.amd64 /usr/local/bin/ruyi
 ```
 ### 安装工具链
 ```bash
@@ -212,7 +212,7 @@ info: skipping already installed package gnu-plct-xthead-3.1.0-ruyi.20250526
 ## YOLOv5s
 ### 示例描述和硬件环境准备
 本示例基于 LicheePi 4A（TH1520）平台，使用 HHB 工具链将 YOLOv5s 模型从 ONNX 格式转换为适用于 RISC-V 架构的可执行程序，并在开发板的 C920 CPU 上运行推理任务。  
-硬件环境：Lichee Pi 4A (16GB)     
+硬件环境：Lichee Pi 4A (16GB)  
 软件环境：RuyiSDK 0.47.0，HHB 2.6.17  
 ### 创建并激活 ruyi 虚拟环境
 如果没有 ruyi 虚拟环境，则创建虚拟环境 venv-sipeed  
